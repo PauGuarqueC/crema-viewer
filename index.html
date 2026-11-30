@@ -1982,7 +1982,7 @@ function renderComparisonChart(canvasId, labels, todayIndex, obsValues, modelSer
     // Comparacio de cremes: una linia per crema (en lloc d'observat + models)
     extra.customSeries.forEach(sr => datasets.push({
       label: sr.label, data: sr.data, borderColor: sr.color,
-      borderWidth: sr.width || 2, pointRadius: 0, tension: 0.15, spanGaps: !!sr.sparse, order: 1,
+      borderWidth: sr.width || 2, borderDash: sr.dash || [], pointRadius: 0, tension: 0.15, spanGaps: !!sr.sparse, order: 1,
     }));
   } else {
     datasets.push({
@@ -3001,10 +3001,9 @@ function renderAnalysisBar(){
   }
   if(!multi){
     html += `<label class="an-bar" style="font-size:12px;cursor:pointer;"><input type="checkbox" id="an-models" ${st.models ? 'checked' : ''}> Mostra els models</label>`;
-    const rSel = st.all.find(r => st.sel.has(anKey(r)));
-    if(rSel && hasEra5(rSel)){
-      html += `<label class="an-bar" style="font-size:12px;cursor:pointer;" title="Reanàlisi ERA5-Land (~9 km): referència de context, no és una observació"><input type="checkbox" id="an-era5" ${st.era5 ? 'checked' : ''}> ERA5-Land</label>`;
-    }
+  }
+  if(st.all.some(r => st.sel.has(anKey(r)) && hasEra5(r))){
+    html += `<label class="an-bar" style="font-size:12px;cursor:pointer;" title="Reanàlisi ERA5-Land (~9 km): referència de context, no és una observació"><input type="checkbox" id="an-era5" ${st.era5 ? 'checked' : ''}> ERA5-Land${multi ? ' (línia discontínua de cada crema)' : ''}</label>`;
   }
   bar.innerHTML = html;
   bar.querySelectorAll('.an-chip').forEach(b => b.addEventListener('click', () => {
@@ -3034,6 +3033,7 @@ function renderAnalysis(){
   const lg = [];
   if(multi){
     recs.forEach(r => lg.push(`<div><span class="sw" style="background:${colorOf(r)};"></span>${escHtml(fmtDataCrema(r.data_crema))}</div>`));
+    if(st.era5 && recs.some(hasEra5)) lg.push('<div><span style="display:inline-block;width:22px;height:0;margin-right:6px;vertical-align:middle;border-top:2px dashed #666;"></span>ERA5-Land de cada crema (discontínua)</div>');
   } else {
     lg.push('<div><span class="sw" style="background:#2b2b2b;"></span>Observat</div>');
     if(st.era5 && hasEra5(recs[0])) lg.push('<div><span style="display:inline-block;width:22px;height:0;margin-right:6px;vertical-align:middle;border-top:2px dashed #7B3FA0;"></span>ERA5-Land' + (recs[0].era5_land && recs[0].era5_land.fonts && Object.values(recs[0].era5_land.fonts).includes('era5') ? ' (vent, radiació i pluja: ERA5, ~31 km)' : '') + '</div>');
@@ -3157,8 +3157,15 @@ function renderAnalysis(){
         const width = recs.length < 4 ? 1.5 : recs.length < 8 ? 1.25 : 1; // 2-3 cremes: 1,5 px; 4-7: 1,25; 8 o mes: 1 (1 crema: 1,75, a part)
         return { label: fmtDataCrema(r.data_crema), color: colorOf(r), data, sparse: !fine, width };
       });
+      // ERA5-Land (horari) de cada crema: mateixa color, discontinua
+      const era5Series = (f) => st.era5 ? recs.filter(hasEra5).map(r => {
+        const e = r.era5_land, data = labels.map(() => null);
+        (e[f] || []).forEach((v, i) => { data[2 * i] = v; });
+        const width = recs.length < 4 ? 1.5 : recs.length < 8 ? 1.25 : 1;
+        return { label: fmtDataCrema(r.data_crema) + ' (ERA5)', color: colorOf(r), data, sparse: true, width: width * 0.9, dash: [5, 3] };
+      }) : [];
       const draw = (id, f, thr, yFixed) => renderComparisonChart(id, labels, todayIndex, [], {}, thr, yFixed, undefined, [], undefined, null, undefined,
-        { ...extra, customSeries: seriesFor(f) });
+        { ...extra, customSeries: seriesFor(f).concat(era5Series(f)) });
       draw('an-temp', 'temp', th.temp);
       draw('an-hr', 'hr', th.hr, { min: 0, max: 100 });
       draw('an-wind', 'wind', th.wind);
