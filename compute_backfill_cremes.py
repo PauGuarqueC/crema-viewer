@@ -29,7 +29,7 @@ CREMES_PATH = REPO_DIR / "data" / "cremes_realitzades.json"
 OBSERVACIONS_PATH = REPO_DIR / "data" / "observacions_10d.json"
 
 MIN_DAYS_OLD = 3  # dia +1 ha d'estar acabat i amb l'arxiu ja complet (dia 0 + dia +1)
-ERA5_MIN_DAYS = 6  # ERA5-Land te un retard d'uns 5 dies
+ERA5_MIN_DAYS = 8  # ERA5 / ERA5-Land arriben amb un retard de ~5 dies i dia +1 acaba a les 24 h de data_crema + 1
 ERA5_URL = "https://archive-api.open-meteo.com/v1/archive"
 MAX_DAYS_RETRY = 10  # passat aquest temps, si dia +1 no arriba a tenir prou hores es deixa estar
 
@@ -87,6 +87,24 @@ def build_30min(codes, sel, dia_m1, dia_p1):
     return out
 
 
+def era5_complet(rows_or_dict, dia_p1):
+    """Cert si dia -1, dia 0 i dia +1 tenen (quasi) totes les hores amb dades de temperatura.
+    Open-Meteo retorna l'eix de temps sencer amb valors nuls per a les hores que ERA5 encara no te:
+    cal mirar els valors, no la longitud."""
+    if isinstance(rows_or_dict, dict):
+        times, temps = rows_or_dict.get("time") or [], rows_or_dict.get("temp") or []
+    else:
+        times, temps = [r["time"] for r in rows_or_dict], [r["temp"] for r in rows_or_dict]
+    dies = sorted({t[:10] for t in times})
+    if len(dies) < 3:
+        return False
+    for d in dies:
+        n = sum(1 for t, v in zip(times, temps) if t[:10] == d and v is not None)
+        if n < 22:
+            return False
+    return True
+
+
 def fetch_era5_land(lat, lon, data_crema):
     """ERA5-Land (reanalisi, ~9 km) per al punt de la crema, hora local, dia -1 .. dia +1.
     Es demana des de 2 dies abans de dia -1 perque el FMC 1h tingui un tram previ
@@ -127,8 +145,8 @@ def fetch_era5_land(lat, lon, data_crema):
         row["fmc"] = fmc
     dia_m1 = (data_crema - timedelta(days=1)).strftime("%Y-%m-%d")
     rows = [r for r in serie if dia_m1 <= r["time"][:10] <= d_fi]
-    if len(rows) < 48 or all(r["temp"] is None for r in rows):
-        return None  # encara no disponible
+    if not era5_complet(rows, d_fi):
+        return None  # encara no disponible (o nomes parcial: ERA5 va a rodes de ~5 dies)
     out = {k: [r[k] for r in rows] for k in ("time", "temp", "hr", "wind", "windDir", "rad", "precip", "fmc")}
     out["elevacio_m"] = data.get("elevation")
     out["fonts"] = fonts  # model usat per a cada variable: era5_land o era5
@@ -140,8 +158,8 @@ def add_era5(cremes, today):
     """Afegeix el camp 'era5_land' (dia -1, 0 i +1, horari) a les cremes que encara no el tenen."""
     n = 0
     for c in cremes:
-        if c.get("era5_v") == 2:
-            continue  # v2: ERA5-Land amb alternativa ERA5 per a vent/radiacio/pluja
+        if c.get("era5_v") == 2 and (not c.get("era5_land") or era5_complet(c["era5_land"], None)):
+            continue  # v2 completa (o ja donada per impossible); les parcials es tornen a demanar
         lat, lon = c.get("lat"), c.get("lon")
         if lat is None or lon is None:
             continue
