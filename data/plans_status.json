@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-08T07:00:19Z",
+  "generat": "2026-12-08T10:00:21Z",
   "plans": {
     "REC_2019_10_La Traveria - Obertes - Garriga": {
       "status": "green",
@@ -12,8 +12,8 @@
           "hour_ok_streak_is_night": false
         },
         "ecmwf_ifs": {
-          "match_streak": 7,
-          "hour_ok_streak": 7,
+          "match_streak": 8,
+          "hour_ok_streak": 8,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
@@ -76,6 +76,79 @@
       },
       "sense_dades": []
     },
+    "REC_2022_01_El Muntaner": {
+      "status": "green",
+      "isNight": false,
+      "streaksByModel": {
+        "icon_eu": {
+          "match_streak": 2,
+          "hour_ok_streak": 2,
+          "match_streak_is_night": true,
+          "hour_ok_streak_is_night": true
+        },
+        "ecmwf_ifs": {
+          "match_streak": 20,
+          "hour_ok_streak": 20,
+          "match_streak_is_night": true,
+          "hour_ok_streak_is_night": true
+        },
+        "gfs_seamless": {
+          "match_streak": 20,
+          "hour_ok_streak": 20,
+          "match_streak_is_night": true,
+          "hour_ok_streak_is_night": true
+        },
+        "arome_france": {
+          "match_streak": 5,
+          "hour_ok_streak": 5,
+          "match_streak_is_night": false,
+          "hour_ok_streak_is_night": false
+        }
+      },
+      "estacions": [
+        {
+          "code": "V5",
+          "nom": "Perafita",
+          "dist_km": 4.2,
+          "alt": 777,
+          "dalt_m": -55,
+          "d_ef_km": 4.5,
+          "variables": [
+            "temp",
+            "hr",
+            "vent",
+            "ventdir",
+            "rad",
+            "precip"
+          ]
+        },
+        {
+          "code": "CC",
+          "nom": "Orís",
+          "dist_km": 6.8,
+          "alt": 627,
+          "dalt_m": -205,
+          "d_ef_km": 9.1,
+          "variables": [
+            "temp",
+            "hr",
+            "vent",
+            "ventdir",
+            "rad",
+            "precip"
+          ]
+        }
+      ],
+      "dispersio": {
+        "temp": 1.1,
+        "hr": 5.0,
+        "vent": 0.4,
+        "alta": false,
+        "variables": []
+      },
+      "representativitat": null,
+      "sense_dades": []
+    },
     "REC_2023_02_Pi negre Coll de Port": {
       "status": "yellow",
       "isNight": false,
@@ -88,7 +161,7 @@
         },
         "ecmwf_ifs": {
           "match_streak": 0,
-          "hour_ok_streak": 12,
+          "hour_ok_streak": 11,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
@@ -163,7 +236,7 @@
         },
         "ecmwf_ifs": {
           "match_streak": 0,
-          "hour_ok_streak": 12,
+          "hour_ok_streak": 13,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
@@ -214,7 +287,7 @@
         },
         "ecmwf_ifs": {
           "match_streak": 0,
-          "hour_ok_streak": 12,
+          "hour_ok_streak": 13,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
@@ -267,8 +340,8 @@
           "hour_ok_streak_is_night": false
         },
         "ecmwf_ifs": {
-          "match_streak": 8,
-          "hour_ok_streak": 8,
+          "match_streak": 9,
+          "hour_ok_streak": 9,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
@@ -496,8 +569,8 @@
           "hour_ok_streak_is_night": false
         },
         "ecmwf_ifs": {
-          "match_streak": 7,
-          "hour_ok_streak": 7,
+          "match_streak": 8,
+          "hour_ok_streak": 8,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
@@ -548,8 +621,8 @@
           "hour_ok_streak_is_night": false
         },
         "ecmwf_ifs": {
-          "match_streak": 4,
-          "hour_ok_streak": 4,
+          "match_streak": 2,
+          "hour_ok_streak": 2,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
@@ -677,8 +750,8 @@
           "hour_ok_streak_is_night": false
         },
         "ecmwf_ifs": {
-          "match_streak": 7,
-          "hour_ok_streak": 7,
+          "match_streak": 8,
+          "hour_ok_streak": 8,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
@@ -729,8 +802,8 @@
           "hour_ok_streak_is_night": false
         },
         "ecmwf_ifs": {
-          "match_streak": 7,
-          "hour_ok_streak": 7,
+          "match_streak": 9,
+          "hour_ok_streak": 9,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
@@ -800,9 +873,9 @@
         },
         "ecmwf_ifs": {
           "match_streak": 0,
-          "hour_ok_streak": 6,
+          "hour_ok_streak": 5,
           "match_streak_is_night": false,
-          "hour_ok_streak_is_night": false
+          "hour_ok_streak_is_night": true
         },
         "gfs_seamless": {
           "match_streak": 0,
@@ -873,7 +946,7 @@
         },
         "ecmwf_ifs": {
           "match_streak": 0,
-          "hour_ok_streak": 10,
+          "hour_ok_streak": 11,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
@@ -1028,10 +1101,10 @@
           "hour_ok_streak_is_night": true
         },
         "ecmwf_ifs": {
-          "match_streak": 36,
-          "hour_ok_streak": 36,
-          "match_streak_is_night": true,
-          "hour_ok_streak_is_night": true
+          "match_streak": 35,
+          "hour_ok_streak": 35,
+          "match_streak_is_night": false,
+          "hour_ok_streak_is_night": false
         },
         "gfs_seamless": {
           "match_streak": 96,
@@ -1101,8 +1174,8 @@
           "hour_ok_streak_is_night": false
         },
         "ecmwf_ifs": {
-          "match_streak": 1,
-          "hour_ok_streak": 1,
+          "match_streak": 0,
+          "hour_ok_streak": 0,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
@@ -1153,7 +1226,7 @@
         },
         "ecmwf_ifs": {
           "match_streak": 0,
-          "hour_ok_streak": 2,
+          "hour_ok_streak": 3,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
@@ -1218,7 +1291,7 @@
     },
     "REP_2022_02_Bosc de Salas": {
       "status": "yellow",
-      "isNight": true,
+      "isNight": false,
       "streaksByModel": {
         "icon_eu": {
           "match_streak": 0,
@@ -1228,7 +1301,7 @@
         },
         "ecmwf_ifs": {
           "match_streak": 0,
-          "hour_ok_streak": 20,
+          "hour_ok_streak": 19,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
@@ -1358,7 +1431,7 @@
         },
         "ecmwf_ifs": {
           "match_streak": 0,
-          "hour_ok_streak": 11,
+          "hour_ok_streak": 8,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
@@ -1465,8 +1538,8 @@
           "hour_ok_streak_is_night": true
         },
         "ecmwf_ifs": {
-          "match_streak": 6,
-          "hour_ok_streak": 16,
+          "match_streak": 1,
+          "hour_ok_streak": 17,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
@@ -1593,8 +1666,8 @@
           "hour_ok_streak_is_night": false
         },
         "ecmwf_ifs": {
-          "match_streak": 6,
-          "hour_ok_streak": 6,
+          "match_streak": 7,
+          "hour_ok_streak": 7,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
@@ -1635,7 +1708,7 @@
       ]
     },
     "REMS_2021_01_Odena-Mas Rumbà": {
-      "status": "green",
+      "status": "yellow",
       "isNight": false,
       "streaksByModel": {
         "icon_eu": {
@@ -1645,8 +1718,8 @@
           "hour_ok_streak_is_night": false
         },
         "ecmwf_ifs": {
-          "match_streak": 7,
-          "hour_ok_streak": 7,
+          "match_streak": 4,
+          "hour_ok_streak": 6,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
@@ -1846,7 +1919,7 @@
         },
         "ecmwf_ifs": {
           "match_streak": 0,
-          "hour_ok_streak": 7,
+          "hour_ok_streak": 6,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
