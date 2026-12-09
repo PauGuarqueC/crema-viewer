@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-09T07:00:21Z",
+  "generat": "2026-12-09T10:00:19Z",
   "plans": {
     "REC_2019_10_La Traveria - Obertes - Garriga": {
       "status": "green",
@@ -111,8 +111,8 @@
           "nom": "Perafita",
           "dist_km": 4.2,
           "alt": 777,
-          "dalt_m": null,
-          "d_ef_km": 4.2,
+          "dalt_m": -55,
+          "d_ef_km": 4.5,
           "variables": [
             "temp",
             "hr",
@@ -127,8 +127,8 @@
           "nom": "Orís",
           "dist_km": 6.8,
           "alt": 627,
-          "dalt_m": null,
-          "d_ef_km": 6.8,
+          "dalt_m": -205,
+          "d_ef_km": 9.1,
           "variables": [
             "temp",
             "hr",
@@ -155,7 +155,7 @@
       "streaksByModel": {
         "icon_eu": {
           "match_streak": 0,
-          "hour_ok_streak": 39,
+          "hour_ok_streak": 29,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
@@ -230,7 +230,7 @@
       "streaksByModel": {
         "icon_eu": {
           "match_streak": 0,
-          "hour_ok_streak": 39,
+          "hour_ok_streak": 29,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
@@ -281,7 +281,7 @@
       "streaksByModel": {
         "icon_eu": {
           "match_streak": 0,
-          "hour_ok_streak": 39,
+          "hour_ok_streak": 29,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
@@ -563,8 +563,8 @@
       "isNight": false,
       "streaksByModel": {
         "icon_eu": {
-          "match_streak": 5,
-          "hour_ok_streak": 5,
+          "match_streak": 4,
+          "hour_ok_streak": 4,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
@@ -669,8 +669,8 @@
       "isNight": false,
       "streaksByModel": {
         "icon_eu": {
-          "match_streak": 12,
-          "hour_ok_streak": 12,
+          "match_streak": 1,
+          "hour_ok_streak": 1,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
@@ -744,8 +744,8 @@
       "isNight": false,
       "streaksByModel": {
         "icon_eu": {
-          "match_streak": 5,
-          "hour_ok_streak": 5,
+          "match_streak": 3,
+          "hour_ok_streak": 3,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
@@ -796,8 +796,8 @@
       "isNight": false,
       "streaksByModel": {
         "icon_eu": {
-          "match_streak": 5,
-          "hour_ok_streak": 5,
+          "match_streak": 4,
+          "hour_ok_streak": 4,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
@@ -867,9 +867,9 @@
       "streaksByModel": {
         "icon_eu": {
           "match_streak": 0,
-          "hour_ok_streak": 7,
+          "hour_ok_streak": 3,
           "match_streak_is_night": false,
-          "hour_ok_streak_is_night": false
+          "hour_ok_streak_is_night": true
         },
         "ecmwf_ifs": {
           "match_streak": 0,
@@ -940,7 +940,7 @@
       "streaksByModel": {
         "icon_eu": {
           "match_streak": 0,
-          "hour_ok_streak": 13,
+          "hour_ok_streak": 8,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
@@ -1009,8 +1009,8 @@
       "isNight": false,
       "streaksByModel": {
         "icon_eu": {
-          "match_streak": 0,
-          "hour_ok_streak": 8,
+          "match_streak": 4,
+          "hour_ok_streak": 7,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
@@ -1168,8 +1168,8 @@
       "isNight": false,
       "streaksByModel": {
         "icon_eu": {
-          "match_streak": 0,
-          "hour_ok_streak": 0,
+          "match_streak": 4,
+          "hour_ok_streak": 4,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
@@ -1220,9 +1220,9 @@
       "streaksByModel": {
         "icon_eu": {
           "match_streak": 0,
-          "hour_ok_streak": 1,
+          "hour_ok_streak": 3,
           "match_streak_is_night": false,
-          "hour_ok_streak_is_night": true
+          "hour_ok_streak_is_night": false
         },
         "ecmwf_ifs": {
           "match_streak": 2,
@@ -1295,7 +1295,7 @@
       "streaksByModel": {
         "icon_eu": {
           "match_streak": 0,
-          "hour_ok_streak": 3,
+          "hour_ok_streak": 4,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
@@ -1371,7 +1371,7 @@
       "streaksByModel": {
         "icon_eu": {
           "match_streak": 0,
-          "hour_ok_streak": 12,
+          "hour_ok_streak": 11,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
@@ -1425,7 +1425,7 @@
       "streaksByModel": {
         "icon_eu": {
           "match_streak": 0,
-          "hour_ok_streak": 4,
+          "hour_ok_streak": 3,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
@@ -1479,7 +1479,7 @@
       "streaksByModel": {
         "icon_eu": {
           "match_streak": 0,
-          "hour_ok_streak": 27,
+          "hour_ok_streak": 29,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
@@ -1528,12 +1528,12 @@
       "sense_dades": []
     },
     "REP_2026_01_Llagunes": {
-      "status": "green",
-      "isNight": true,
+      "status": "yellow",
+      "isNight": false,
       "streaksByModel": {
         "icon_eu": {
-          "match_streak": 23,
-          "hour_ok_streak": 23,
+          "match_streak": 18,
+          "hour_ok_streak": 18,
           "match_streak_is_night": true,
           "hour_ok_streak_is_night": true
         },
@@ -1788,10 +1788,10 @@
       "isNight": false,
       "streaksByModel": {
         "icon_eu": {
-          "match_streak": 3,
-          "hour_ok_streak": 3,
-          "match_streak_is_night": true,
-          "hour_ok_streak_is_night": true
+          "match_streak": 1,
+          "hour_ok_streak": 1,
+          "match_streak_is_night": false,
+          "hour_ok_streak_is_night": false
         },
         "ecmwf_ifs": {
           "match_streak": 0,
@@ -1908,12 +1908,12 @@
       "sense_dades": []
     },
     "REMS_2025_04_Bruguers": {
-      "status": "yellow",
+      "status": "red",
       "isNight": false,
       "streaksByModel": {
         "icon_eu": {
           "match_streak": 0,
-          "hour_ok_streak": 5,
+          "hour_ok_streak": 4,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
