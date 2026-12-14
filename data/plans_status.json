@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-14T13:00:29Z",
+  "generat": "2026-12-14T16:00:29Z",
   "plans": {
     "REC_2019_10_La Traveria - Obertes - Garriga": {
       "status": "green",
@@ -24,8 +24,8 @@
           "hour_ok_streak_is_night": true
         },
         "arome_france": {
-          "match_streak": 3,
-          "hour_ok_streak": 3,
+          "match_streak": 4,
+          "hour_ok_streak": 4,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         }
@@ -62,8 +62,8 @@
         }
       ],
       "dispersio": {
-        "temp": 2.1,
-        "hr": 6.2,
+        "temp": 3.1,
+        "hr": 9.0,
         "vent": null,
         "alta": false,
         "variables": []
@@ -97,8 +97,8 @@
           "hour_ok_streak_is_night": true
         },
         "arome_france": {
-          "match_streak": 21,
-          "hour_ok_streak": 21,
+          "match_streak": 20,
+          "hour_ok_streak": 20,
           "match_streak_is_night": true,
           "hour_ok_streak_is_night": true
         }
@@ -109,8 +109,8 @@
           "nom": "Perafita",
           "dist_km": 4.2,
           "alt": 777,
-          "dalt_m": -55,
-          "d_ef_km": 4.5,
+          "dalt_m": null,
+          "d_ef_km": 4.2,
           "variables": [
             "temp",
             "hr",
@@ -125,8 +125,8 @@
           "nom": "Orís",
           "dist_km": 6.8,
           "alt": 627,
-          "dalt_m": -205,
-          "d_ef_km": 9.1,
+          "dalt_m": null,
+          "d_ef_km": 6.8,
           "variables": [
             "temp",
             "hr",
@@ -138,9 +138,9 @@
         }
       ],
       "dispersio": {
-        "temp": 1.5,
-        "hr": 5.5,
-        "vent": 0.5,
+        "temp": 1.7,
+        "hr": 4.2,
+        "vent": 0.7,
         "alta": false,
         "variables": []
       },
@@ -171,7 +171,7 @@
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 33,
+          "hour_ok_streak": 32,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         }
@@ -208,8 +208,8 @@
         }
       ],
       "dispersio": {
-        "temp": 7.4,
-        "hr": 11.5,
+        "temp": 6.5,
+        "hr": 14.0,
         "vent": null,
         "alta": true,
         "variables": [
@@ -388,172 +388,13 @@
         }
       ],
       "dispersio": {
-        "temp": 1.3,
-        "hr": 1.2,
+        "temp": 1.6,
+        "hr": 0.0,
         "vent": null,
         "alta": false,
         "variables": []
       },
       "representativitat": null,
-      "sense_dades": []
-    },
-    "REC_2023_09_Pujol Melós": {
-      "status": "green",
-      "isNight": false,
-      "streaksByModel": {
-        "icon_eu": {
-          "match_streak": 6,
-          "hour_ok_streak": 6,
-          "match_streak_is_night": false,
-          "hour_ok_streak_is_night": false
-        },
-        "ecmwf_ifs": {
-          "match_streak": 36,
-          "hour_ok_streak": 36,
-          "match_streak_is_night": true,
-          "hour_ok_streak_is_night": true
-        },
-        "gfs_seamless": {
-          "match_streak": 49,
-          "hour_ok_streak": 49,
-          "match_streak_is_night": true,
-          "hour_ok_streak_is_night": true
-        },
-        "arome_france": {
-          "match_streak": 5,
-          "hour_ok_streak": 5,
-          "match_streak_is_night": false,
-          "hour_ok_streak_is_night": false
-        }
-      },
-      "estacions": [
-        {
-          "code": "XT",
-          "nom": "Solsona",
-          "dist_km": 11.1,
-          "alt": 692,
-          "dalt_m": 55,
-          "d_ef_km": 11.2,
-          "variables": [
-            "temp",
-            "hr",
-            "vent",
-            "ventdir",
-            "rad",
-            "precip"
-          ]
-        },
-        {
-          "code": "MQ",
-          "nom": "Cardona",
-          "dist_km": 11.5,
-          "alt": 402,
-          "dalt_m": -235,
-          "d_ef_km": 13.5,
-          "variables": [
-            "temp",
-            "hr",
-            "precip"
-          ]
-        },
-        {
-          "code": "MV",
-          "nom": "Guixers - Valls",
-          "dist_km": 13.7,
-          "alt": 845,
-          "dalt_m": 208,
-          "d_ef_km": 15.0,
-          "variables": [
-            "temp",
-            "hr",
-            "precip"
-          ]
-        }
-      ],
-      "dispersio": {
-        "temp": 3.2,
-        "hr": 5.0,
-        "vent": null,
-        "alta": false,
-        "variables": []
-      },
-      "representativitat": {
-        "nivell": "moderada",
-        "motiu": "distancia"
-      },
-      "sense_dades": []
-    },
-    "REC_2023_10_Can Feliu 2": {
-      "status": "green",
-      "isNight": false,
-      "streaksByModel": {
-        "icon_eu": {
-          "match_streak": 6,
-          "hour_ok_streak": 6,
-          "match_streak_is_night": false,
-          "hour_ok_streak_is_night": false
-        },
-        "ecmwf_ifs": {
-          "match_streak": 36,
-          "hour_ok_streak": 36,
-          "match_streak_is_night": true,
-          "hour_ok_streak_is_night": true
-        },
-        "gfs_seamless": {
-          "match_streak": 49,
-          "hour_ok_streak": 49,
-          "match_streak_is_night": true,
-          "hour_ok_streak_is_night": true
-        },
-        "arome_france": {
-          "match_streak": 5,
-          "hour_ok_streak": 5,
-          "match_streak_is_night": false,
-          "hour_ok_streak_is_night": false
-        }
-      },
-      "estacions": [
-        {
-          "code": "MQ",
-          "nom": "Cardona",
-          "dist_km": 10.1,
-          "alt": 402,
-          "dalt_m": -182,
-          "d_ef_km": 11.5,
-          "variables": [
-            "temp",
-            "hr",
-            "precip"
-          ]
-        },
-        {
-          "code": "XT",
-          "nom": "Solsona",
-          "dist_km": 11.4,
-          "alt": 692,
-          "dalt_m": 108,
-          "d_ef_km": 11.8,
-          "variables": [
-            "temp",
-            "hr",
-            "vent",
-            "ventdir",
-            "rad",
-            "precip"
-          ]
-        }
-      ],
-      "dispersio": {
-        "temp": 1.0,
-        "hr": 3.0,
-        "vent": null,
-        "alta": false,
-        "variables": []
-      },
-      "representativitat": {
-        "nivell": "moderada",
-        "motiu": "distancia"
-      },
       "sense_dades": []
     },
     "REC_2024_01_Clapers": {
@@ -579,8 +420,8 @@
           "hour_ok_streak_is_night": false
         },
         "arome_france": {
-          "match_streak": 4,
-          "hour_ok_streak": 4,
+          "match_streak": 5,
+          "hour_ok_streak": 5,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         }
@@ -591,8 +432,8 @@
           "nom": "Artés",
           "dist_km": 7.9,
           "alt": 287,
-          "dalt_m": -173,
-          "d_ef_km": 9.4,
+          "dalt_m": null,
+          "d_ef_km": 7.9,
           "variables": [
             "temp",
             "hr",
@@ -631,8 +472,8 @@
           "hour_ok_streak_is_night": true
         },
         "arome_france": {
-          "match_streak": 2,
-          "hour_ok_streak": 2,
+          "match_streak": 1,
+          "hour_ok_streak": 1,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         }
@@ -723,8 +564,8 @@
         }
       ],
       "dispersio": {
-        "temp": 2.1,
-        "hr": 6.2,
+        "temp": 3.1,
+        "hr": 9.0,
         "vent": null,
         "alta": false,
         "variables": []
@@ -810,8 +651,8 @@
           "hour_ok_streak_is_night": false
         },
         "arome_france": {
-          "match_streak": 1,
-          "hour_ok_streak": 1,
+          "match_streak": 2,
+          "hour_ok_streak": 2,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         }
@@ -848,8 +689,8 @@
         }
       ],
       "dispersio": {
-        "temp": 1.3,
-        "hr": 1.2,
+        "temp": 1.6,
+        "hr": 0.0,
         "vent": null,
         "alta": false,
         "variables": []
@@ -881,7 +722,7 @@
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 4,
+          "hour_ok_streak": 6,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         }
@@ -918,8 +759,8 @@
         }
       ],
       "dispersio": {
-        "temp": 1.0,
-        "hr": 4.2,
+        "temp": 1.1,
+        "hr": 6.0,
         "vent": null,
         "alta": false,
         "variables": []
@@ -954,7 +795,7 @@
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 14,
+          "hour_ok_streak": 7,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         }
@@ -991,8 +832,8 @@
         }
       ],
       "dispersio": {
-        "temp": 2.0,
-        "hr": 8.2,
+        "temp": 2.6,
+        "hr": 11.2,
         "vent": null,
         "alta": false,
         "variables": []
@@ -1001,7 +842,7 @@
       "sense_dades": []
     },
     "REG_2023_03_Montgrí III": {
-      "status": "green",
+      "status": "yellow",
       "isNight": false,
       "streaksByModel": {
         "icon_eu": {
@@ -1023,9 +864,9 @@
           "hour_ok_streak_is_night": false
         },
         "arome_france": {
-          "match_streak": 13,
-          "hour_ok_streak": 13,
-          "match_streak_is_night": false,
+          "match_streak": 6,
+          "hour_ok_streak": 12,
+          "match_streak_is_night": true,
           "hour_ok_streak_is_night": false
         }
       },
@@ -1077,8 +918,8 @@
         }
       ],
       "dispersio": {
-        "temp": 0.6,
-        "hr": 2.5,
+        "temp": 1.1,
+        "hr": 5.5,
         "vent": 1.0,
         "alta": false,
         "variables": []
@@ -1109,8 +950,8 @@
           "hour_ok_streak_is_night": true
         },
         "arome_france": {
-          "match_streak": 37,
-          "hour_ok_streak": 37,
+          "match_streak": 35,
+          "hour_ok_streak": 35,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         }
@@ -1150,8 +991,8 @@
         }
       ],
       "dispersio": {
-        "temp": 0.8,
-        "hr": 4.0,
+        "temp": 1.2,
+        "hr": 4.5,
         "vent": 0.8,
         "alta": false,
         "variables": []
@@ -1182,8 +1023,8 @@
           "hour_ok_streak_is_night": false
         },
         "arome_france": {
-          "match_streak": 5,
-          "hour_ok_streak": 5,
+          "match_streak": 4,
+          "hour_ok_streak": 4,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         }
@@ -1274,9 +1115,9 @@
         }
       ],
       "dispersio": {
-        "temp": 0.7,
-        "hr": 4.5,
-        "vent": 2.4,
+        "temp": 1.5,
+        "hr": 6.5,
+        "vent": 2.0,
         "alta": false,
         "variables": []
       },
@@ -1307,9 +1148,9 @@
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 4,
+          "hour_ok_streak": 2,
           "match_streak_is_night": false,
-          "hour_ok_streak_is_night": true
+          "hour_ok_streak_is_night": false
         }
       },
       "estacions": [
@@ -1347,9 +1188,9 @@
         }
       ],
       "dispersio": {
-        "temp": 1.2,
+        "temp": 1.4,
         "hr": 1.5,
-        "vent": 0.5,
+        "vent": 0.4,
         "alta": false,
         "variables": []
       },
@@ -1382,8 +1223,8 @@
           "hour_ok_streak_is_night": true
         },
         "arome_france": {
-          "match_streak": 11,
-          "hour_ok_streak": 12,
+          "match_streak": 13,
+          "hour_ok_streak": 13,
           "match_streak_is_night": true,
           "hour_ok_streak_is_night": true
         }
@@ -1640,13 +1481,11 @@
         }
       ],
       "dispersio": {
-        "temp": 4.0,
-        "hr": 8.2,
-        "vent": 0.6,
-        "alta": true,
-        "variables": [
-          "temp"
-        ]
+        "temp": 3.4,
+        "hr": 5.0,
+        "vent": 0.4,
+        "alta": false,
+        "variables": []
       },
       "representativitat": null,
       "sense_dades": []
@@ -1674,10 +1513,10 @@
           "hour_ok_streak_is_night": false
         },
         "arome_france": {
-          "match_streak": 6,
-          "hour_ok_streak": 6,
-          "match_streak_is_night": false,
-          "hour_ok_streak_is_night": false
+          "match_streak": 4,
+          "hour_ok_streak": 4,
+          "match_streak_is_night": true,
+          "hour_ok_streak_is_night": true
         }
       },
       "estacions": [
@@ -1767,9 +1606,9 @@
         }
       ],
       "dispersio": {
-        "temp": 1.6,
-        "hr": 0.8,
-        "vent": 0.5,
+        "temp": 1.5,
+        "hr": 0.0,
+        "vent": 0.4,
         "alta": false,
         "variables": []
       },
@@ -1894,9 +1733,9 @@
         }
       ],
       "dispersio": {
-        "temp": 2.9,
-        "hr": 5.0,
-        "vent": 0.6,
+        "temp": 2.6,
+        "hr": 4.8,
+        "vent": 0.8,
         "alta": false,
         "variables": []
       },
@@ -1967,9 +1806,9 @@
         }
       ],
       "dispersio": {
-        "temp": 1.6,
-        "hr": 0.8,
-        "vent": 0.5,
+        "temp": 1.5,
+        "hr": 0.0,
+        "vent": 0.4,
         "alta": false,
         "variables": []
       },
