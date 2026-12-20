@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-20T13:00:29Z",
+  "generat": "2026-12-20T16:00:37Z",
   "plans": {
     "REC_2023_03_Pi negre Estivella": {
       "status": "yellow",
@@ -25,7 +25,7 @@
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 3,
+          "hour_ok_streak": 2,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         }
@@ -36,8 +36,8 @@
           "nom": "el Port del Comte (2.288 m)",
           "dist_km": 1.4,
           "alt": 2288,
-          "dalt_m": 263,
-          "d_ef_km": 8.0,
+          "dalt_m": null,
+          "d_ef_km": 1.4,
           "variables": [
             "temp",
             "hr",
@@ -76,7 +76,7 @@
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 3,
+          "hour_ok_streak": 2,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         }
@@ -130,7 +130,7 @@
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 0,
+          "hour_ok_streak": 1,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         }
@@ -167,8 +167,8 @@
         }
       ],
       "dispersio": {
-        "temp": 1.2,
-        "hr": 2.0,
+        "temp": 1.4,
+        "hr": 3.0,
         "vent": null,
         "alta": false,
         "variables": []
@@ -250,8 +250,8 @@
         }
       ],
       "dispersio": {
-        "temp": 2.1,
-        "hr": 5.2,
+        "temp": 2.4,
+        "hr": 6.0,
         "vent": null,
         "alta": false,
         "variables": []
@@ -286,7 +286,7 @@
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 0,
+          "hour_ok_streak": 2,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         }
@@ -323,8 +323,8 @@
         }
       ],
       "dispersio": {
-        "temp": 1.4,
-        "hr": 5.2,
+        "temp": 1.5,
+        "hr": 6.0,
         "vent": null,
         "alta": false,
         "variables": []
@@ -411,7 +411,7 @@
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 0,
+          "hour_ok_streak": 1,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         }
@@ -502,8 +502,8 @@
         }
       ],
       "dispersio": {
-        "temp": 1.9,
-        "hr": 6.5,
+        "temp": 2.4,
+        "hr": 8.0,
         "vent": null,
         "alta": false,
         "variables": []
@@ -627,8 +627,8 @@
         }
       ],
       "dispersio": {
-        "temp": 1.2,
-        "hr": 2.0,
+        "temp": 1.4,
+        "hr": 3.0,
         "vent": null,
         "alta": false,
         "variables": []
@@ -697,7 +697,7 @@
         }
       ],
       "dispersio": {
-        "temp": 1.5,
+        "temp": 2.1,
         "hr": 7.0,
         "vent": null,
         "alta": false,
@@ -733,7 +733,7 @@
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 5,
+          "hour_ok_streak": 6,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         }
@@ -770,11 +770,13 @@
         }
       ],
       "dispersio": {
-        "temp": 3.1,
-        "hr": 14.0,
+        "temp": 4.0,
+        "hr": 15.8,
         "vent": null,
-        "alta": false,
-        "variables": []
+        "alta": true,
+        "variables": [
+          "temp"
+        ]
       },
       "representativitat": null,
       "sense_dades": []
@@ -803,7 +805,7 @@
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 11,
+          "hour_ok_streak": 16,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         }
@@ -856,9 +858,9 @@
         }
       ],
       "dispersio": {
-        "temp": 1.3,
-        "hr": 7.8,
-        "vent": 0.9,
+        "temp": 1.5,
+        "hr": 9.2,
+        "vent": 0.6,
         "alta": false,
         "variables": []
       },
@@ -889,7 +891,7 @@
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 10,
+          "hour_ok_streak": 11,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         }
@@ -930,8 +932,8 @@
       ],
       "dispersio": {
         "temp": 1.0,
-        "hr": 5.2,
-        "vent": 0.6,
+        "hr": 5.0,
+        "vent": 0.9,
         "alta": false,
         "variables": []
       },
@@ -1053,11 +1055,13 @@
         }
       ],
       "dispersio": {
-        "temp": 0.5,
-        "hr": 5.5,
-        "vent": 1.2,
-        "alta": false,
-        "variables": []
+        "temp": 0.6,
+        "hr": 6.0,
+        "vent": 3.4,
+        "alta": true,
+        "variables": [
+          "vent"
+        ]
       },
       "representativitat": null,
       "sense_dades": []
@@ -1086,7 +1090,7 @@
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 1,
+          "hour_ok_streak": 2,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         }
@@ -1126,9 +1130,9 @@
         }
       ],
       "dispersio": {
-        "temp": 0.9,
-        "hr": 1.0,
-        "vent": 0.3,
+        "temp": 0.6,
+        "hr": 2.5,
+        "vent": 0.4,
         "alta": false,
         "variables": []
       },
@@ -1162,7 +1166,7 @@
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 7,
+          "hour_ok_streak": 11,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         }
@@ -1270,7 +1274,7 @@
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 7,
+          "hour_ok_streak": 6,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         }
@@ -1419,9 +1423,9 @@
         }
       ],
       "dispersio": {
-        "temp": 2.0,
-        "hr": 1.2,
-        "vent": 0.5,
+        "temp": 2.2,
+        "hr": 2.0,
+        "vent": 0.6,
         "alta": false,
         "variables": []
       },
@@ -1544,9 +1548,9 @@
         }
       ],
       "dispersio": {
-        "temp": 0.8,
-        "hr": 1.8,
-        "vent": 0.3,
+        "temp": 0.4,
+        "hr": 2.0,
+        "vent": 0.6,
         "alta": false,
         "variables": []
       },
@@ -1671,9 +1675,9 @@
         }
       ],
       "dispersio": {
-        "temp": 1.5,
-        "hr": 7.5,
-        "vent": 0.6,
+        "temp": 1.2,
+        "hr": 6.8,
+        "vent": 1.0,
         "alta": false,
         "variables": []
       },
@@ -1744,9 +1748,9 @@
         }
       ],
       "dispersio": {
-        "temp": 0.8,
-        "hr": 1.8,
-        "vent": 0.3,
+        "temp": 0.4,
+        "hr": 2.0,
+        "vent": 0.6,
         "alta": false,
         "variables": []
       },
