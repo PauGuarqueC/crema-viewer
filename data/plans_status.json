@@ -1,31 +1,31 @@
 {
-  "generat": "2026-12-24T22:00:22Z",
+  "generat": "2026-12-25T04:00:26Z",
   "plans": {
     "REC_2019_10_La Traveria - Obertes - Garriga": {
-      "status": "yellow",
+      "status": "green",
       "isNight": false,
       "streaksByModel": {
         "icon_eu": {
-          "match_streak": 1,
+          "match_streak": 8,
           "hour_ok_streak": 10,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
         "ecmwf_ifs": {
-          "match_streak": 0,
-          "hour_ok_streak": 27,
+          "match_streak": 10,
+          "hour_ok_streak": 21,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
         "gfs_seamless": {
-          "match_streak": 15,
-          "hour_ok_streak": 37,
+          "match_streak": 0,
+          "hour_ok_streak": 41,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 4,
+          "hour_ok_streak": 5,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         }
@@ -62,8 +62,8 @@
         }
       ],
       "dispersio": {
-        "temp": 3.0,
-        "hr": 21.2,
+        "temp": 3.1,
+        "hr": 23.5,
         "vent": null,
         "alta": true,
         "variables": [
@@ -76,43 +76,43 @@
       },
       "sense_dades": []
     },
-    "REC_2023_04 Pi negre Querol": {
+    "REC_2022_01_El Muntaner": {
       "status": "yellow",
       "isNight": false,
       "streaksByModel": {
         "icon_eu": {
           "match_streak": 0,
-          "hour_ok_streak": 23,
+          "hour_ok_streak": 35,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
         "ecmwf_ifs": {
-          "match_streak": 0,
-          "hour_ok_streak": 24,
+          "match_streak": 9,
+          "hour_ok_streak": 26,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
         "gfs_seamless": {
-          "match_streak": 0,
-          "hour_ok_streak": 38,
-          "match_streak_is_night": false,
+          "match_streak": 13,
+          "hour_ok_streak": 32,
+          "match_streak_is_night": true,
           "hour_ok_streak_is_night": true
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 11,
+          "hour_ok_streak": 35,
           "match_streak_is_night": false,
-          "hour_ok_streak_is_night": false
+          "hour_ok_streak_is_night": true
         }
       },
       "estacions": [
         {
-          "code": "ZE",
-          "nom": "el Port del Comte (2.288 m)",
-          "dist_km": 4.4,
-          "alt": 2288,
-          "dalt_m": null,
-          "d_ef_km": 4.4,
+          "code": "V5",
+          "nom": "Perafita",
+          "dist_km": 4.2,
+          "alt": 777,
+          "dalt_m": -55,
+          "d_ef_km": 4.5,
           "variables": [
             "temp",
             "hr",
@@ -123,12 +123,85 @@
           ]
         },
         {
-          "code": "MV",
-          "nom": "Guixers - Valls",
-          "dist_km": 9.1,
-          "alt": 845,
-          "dalt_m": null,
+          "code": "CC",
+          "nom": "Orís",
+          "dist_km": 6.8,
+          "alt": 627,
+          "dalt_m": -205,
           "d_ef_km": 9.1,
+          "variables": [
+            "temp",
+            "hr",
+            "vent",
+            "ventdir",
+            "rad",
+            "precip"
+          ]
+        }
+      ],
+      "dispersio": {
+        "temp": 1.4,
+        "hr": 6.0,
+        "vent": 0.3,
+        "alta": false,
+        "variables": []
+      },
+      "representativitat": null,
+      "sense_dades": []
+    },
+    "REC_2023_02_Pi negre Coll de Port": {
+      "status": "yellow",
+      "isNight": false,
+      "streaksByModel": {
+        "icon_eu": {
+          "match_streak": 0,
+          "hour_ok_streak": 35,
+          "match_streak_is_night": false,
+          "hour_ok_streak_is_night": false
+        },
+        "ecmwf_ifs": {
+          "match_streak": 0,
+          "hour_ok_streak": 26,
+          "match_streak_is_night": false,
+          "hour_ok_streak_is_night": true
+        },
+        "gfs_seamless": {
+          "match_streak": 0,
+          "hour_ok_streak": 20,
+          "match_streak_is_night": false,
+          "hour_ok_streak_is_night": true
+        },
+        "arome_france": {
+          "match_streak": 0,
+          "hour_ok_streak": 9,
+          "match_streak_is_night": false,
+          "hour_ok_streak_is_night": false
+        }
+      },
+      "estacions": [
+        {
+          "code": "ZE",
+          "nom": "el Port del Comte (2.288 m)",
+          "dist_km": 2.5,
+          "alt": 2288,
+          "dalt_m": 603,
+          "d_ef_km": 18.3,
+          "variables": [
+            "temp",
+            "hr",
+            "vent",
+            "ventdir",
+            "rad",
+            "precip"
+          ]
+        },
+        {
+          "code": "Y4",
+          "nom": "Alinyà",
+          "dist_km": 10.7,
+          "alt": 1161,
+          "dalt_m": -524,
+          "d_ef_km": 19.0,
           "variables": [
             "temp",
             "hr",
@@ -137,16 +210,123 @@
         }
       ],
       "dispersio": {
-        "temp": 5.0,
-        "hr": 45.5,
+        "temp": 6.9,
+        "hr": 6.2,
         "vent": null,
         "alta": true,
         "variables": [
-          "temp",
-          "hr"
+          "temp"
         ]
       },
+      "representativitat": {
+        "nivell": "alta",
+        "motiu": "desnivell"
+      },
+      "sense_dades": []
+    },
+    "REC_2023_03_Pi negre Estivella": {
+      "status": "yellow",
+      "isNight": false,
+      "streaksByModel": {
+        "icon_eu": {
+          "match_streak": 0,
+          "hour_ok_streak": 35,
+          "match_streak_is_night": false,
+          "hour_ok_streak_is_night": false
+        },
+        "ecmwf_ifs": {
+          "match_streak": 0,
+          "hour_ok_streak": 26,
+          "match_streak_is_night": false,
+          "hour_ok_streak_is_night": true
+        },
+        "gfs_seamless": {
+          "match_streak": 0,
+          "hour_ok_streak": 20,
+          "match_streak_is_night": false,
+          "hour_ok_streak_is_night": true
+        },
+        "arome_france": {
+          "match_streak": 0,
+          "hour_ok_streak": 15,
+          "match_streak_is_night": false,
+          "hour_ok_streak_is_night": false
+        }
+      },
+      "estacions": [
+        {
+          "code": "ZE",
+          "nom": "el Port del Comte (2.288 m)",
+          "dist_km": 1.4,
+          "alt": 2288,
+          "dalt_m": 263,
+          "d_ef_km": 8.0,
+          "variables": [
+            "temp",
+            "hr",
+            "vent",
+            "ventdir",
+            "rad",
+            "precip"
+          ]
+        }
+      ],
+      "dispersio": null,
       "representativitat": null,
+      "sense_dades": []
+    },
+    "REC_2023_04 Pi negre Querol": {
+      "status": "yellow",
+      "isNight": false,
+      "streaksByModel": {
+        "icon_eu": {
+          "match_streak": 0,
+          "hour_ok_streak": 35,
+          "match_streak_is_night": false,
+          "hour_ok_streak_is_night": false
+        },
+        "ecmwf_ifs": {
+          "match_streak": 0,
+          "hour_ok_streak": 26,
+          "match_streak_is_night": false,
+          "hour_ok_streak_is_night": true
+        },
+        "gfs_seamless": {
+          "match_streak": 0,
+          "hour_ok_streak": 42,
+          "match_streak_is_night": false,
+          "hour_ok_streak_is_night": true
+        },
+        "arome_france": {
+          "match_streak": 0,
+          "hour_ok_streak": 15,
+          "match_streak_is_night": false,
+          "hour_ok_streak_is_night": false
+        }
+      },
+      "estacions": [
+        {
+          "code": "ZE",
+          "nom": "el Port del Comte (2.288 m)",
+          "dist_km": 4.4,
+          "alt": 2288,
+          "dalt_m": 435,
+          "d_ef_km": 13.8,
+          "variables": [
+            "temp",
+            "hr",
+            "vent",
+            "ventdir",
+            "rad",
+            "precip"
+          ]
+        }
+      ],
+      "dispersio": null,
+      "representativitat": {
+        "nivell": "moderada",
+        "motiu": "desnivell"
+      },
       "sense_dades": []
     },
     "REC_2023_06_Font del Morral": {
@@ -154,21 +334,21 @@
       "isNight": false,
       "streaksByModel": {
         "icon_eu": {
-          "match_streak": 0,
+          "match_streak": 7,
           "hour_ok_streak": 7,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
         "ecmwf_ifs": {
-          "match_streak": 11,
-          "hour_ok_streak": 16,
+          "match_streak": 8,
+          "hour_ok_streak": 12,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
         "gfs_seamless": {
-          "match_streak": 19,
-          "hour_ok_streak": 71,
-          "match_streak_is_night": true,
+          "match_streak": 0,
+          "hour_ok_streak": 56,
+          "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
         "arome_france": {
@@ -210,7 +390,7 @@
         }
       ],
       "dispersio": {
-        "temp": 1.8,
+        "temp": 2.0,
         "hr": 7.5,
         "vent": null,
         "alta": false,
@@ -225,7 +405,7 @@
       "streaksByModel": {
         "icon_eu": {
           "match_streak": 0,
-          "hour_ok_streak": 13,
+          "hour_ok_streak": 16,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
@@ -243,7 +423,7 @@
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 21,
+          "hour_ok_streak": 22,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         }
@@ -293,13 +473,11 @@
         }
       ],
       "dispersio": {
-        "temp": 3.8,
-        "hr": 20.5,
+        "temp": 3.5,
+        "hr": 19.0,
         "vent": null,
-        "alta": true,
-        "variables": [
-          "hr"
-        ]
+        "alta": false,
+        "variables": []
       },
       "representativitat": {
         "nivell": "moderada",
@@ -313,7 +491,7 @@
       "streaksByModel": {
         "icon_eu": {
           "match_streak": 0,
-          "hour_ok_streak": 13,
+          "hour_ok_streak": 16,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
@@ -331,7 +509,7 @@
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 18,
+          "hour_ok_streak": 16,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         }
@@ -368,8 +546,8 @@
         }
       ],
       "dispersio": {
-        "temp": 2.5,
-        "hr": 19.0,
+        "temp": 2.0,
+        "hr": 16.2,
         "vent": null,
         "alta": false,
         "variables": []
@@ -382,23 +560,23 @@
     },
     "REC_2024_01_Clapers": {
       "status": "green",
-      "isNight": true,
+      "isNight": false,
       "streaksByModel": {
         "icon_eu": {
-          "match_streak": 0,
-          "hour_ok_streak": 10,
-          "match_streak_is_night": false,
-          "hour_ok_streak_is_night": false
+          "match_streak": 14,
+          "hour_ok_streak": 14,
+          "match_streak_is_night": true,
+          "hour_ok_streak_is_night": true
         },
         "ecmwf_ifs": {
-          "match_streak": 9,
-          "hour_ok_streak": 27,
+          "match_streak": 18,
+          "hour_ok_streak": 22,
           "match_streak_is_night": true,
           "hour_ok_streak_is_night": true
         },
         "gfs_seamless": {
-          "match_streak": 16,
-          "hour_ok_streak": 37,
+          "match_streak": 0,
+          "hour_ok_streak": 49,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
@@ -438,13 +616,13 @@
       "streaksByModel": {
         "icon_eu": {
           "match_streak": 0,
-          "hour_ok_streak": 17,
+          "hour_ok_streak": 20,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
         "ecmwf_ifs": {
           "match_streak": 0,
-          "hour_ok_streak": 17,
+          "hour_ok_streak": 19,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
@@ -456,7 +634,7 @@
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 7,
+          "hour_ok_streak": 3,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         }
@@ -491,20 +669,20 @@
       "isNight": false,
       "streaksByModel": {
         "icon_eu": {
-          "match_streak": 2,
-          "hour_ok_streak": 36,
-          "match_streak_is_night": false,
+          "match_streak": 17,
+          "hour_ok_streak": 27,
+          "match_streak_is_night": true,
           "hour_ok_streak_is_night": true
         },
         "ecmwf_ifs": {
-          "match_streak": 0,
-          "hour_ok_streak": 26,
-          "match_streak_is_night": false,
+          "match_streak": 19,
+          "hour_ok_streak": 20,
+          "match_streak_is_night": true,
           "hour_ok_streak_is_night": true
         },
         "gfs_seamless": {
-          "match_streak": 15,
-          "hour_ok_streak": 37,
+          "match_streak": 0,
+          "hour_ok_streak": 41,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
@@ -547,8 +725,8 @@
         }
       ],
       "dispersio": {
-        "temp": 3.0,
-        "hr": 21.2,
+        "temp": 3.1,
+        "hr": 23.5,
         "vent": null,
         "alta": true,
         "variables": [
@@ -573,19 +751,19 @@
         },
         "ecmwf_ifs": {
           "match_streak": 0,
-          "hour_ok_streak": 17,
+          "hour_ok_streak": 32,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
         "gfs_seamless": {
           "match_streak": 0,
-          "hour_ok_streak": 47,
+          "hour_ok_streak": 48,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 3,
+          "hour_ok_streak": 4,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         }
@@ -615,24 +793,24 @@
     },
     "REC_2026_02_Can Tomàs": {
       "status": "green",
-      "isNight": true,
+      "isNight": false,
       "streaksByModel": {
         "icon_eu": {
-          "match_streak": 0,
-          "hour_ok_streak": 6,
+          "match_streak": 7,
+          "hour_ok_streak": 7,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
         "ecmwf_ifs": {
-          "match_streak": 8,
-          "hour_ok_streak": 27,
-          "match_streak_is_night": true,
+          "match_streak": 11,
+          "hour_ok_streak": 21,
+          "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
         "gfs_seamless": {
-          "match_streak": 8,
-          "hour_ok_streak": 36,
-          "match_streak_is_night": true,
+          "match_streak": 0,
+          "hour_ok_streak": 20,
+          "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
         "arome_france": {
@@ -674,7 +852,7 @@
         }
       ],
       "dispersio": {
-        "temp": 1.8,
+        "temp": 2.0,
         "hr": 7.5,
         "vent": null,
         "alta": false,
@@ -684,26 +862,26 @@
       "sense_dades": []
     },
     "REG_2008_02_Mas Fumats": {
-      "status": "red",
+      "status": "yellow",
       "isNight": false,
       "streaksByModel": {
         "icon_eu": {
           "match_streak": 0,
-          "hour_ok_streak": 5,
+          "hour_ok_streak": 15,
           "match_streak_is_night": false,
-          "hour_ok_streak_is_night": false
+          "hour_ok_streak_is_night": true
         },
         "ecmwf_ifs": {
           "match_streak": 0,
-          "hour_ok_streak": 7,
+          "hour_ok_streak": 8,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
         "gfs_seamless": {
           "match_streak": 0,
-          "hour_ok_streak": 3,
+          "hour_ok_streak": 13,
           "match_streak_is_night": false,
-          "hour_ok_streak_is_night": true
+          "hour_ok_streak_is_night": false
         },
         "arome_france": {
           "match_streak": 0,
@@ -744,7 +922,7 @@
         }
       ],
       "dispersio": {
-        "temp": 0.8,
+        "temp": 1.0,
         "hr": 3.5,
         "vent": null,
         "alta": false,
@@ -757,30 +935,30 @@
       "sense_dades": []
     },
     "REG_2016_01_Coll de Banyuls_II": {
-      "status": "red",
+      "status": "yellow",
       "isNight": false,
       "streaksByModel": {
         "icon_eu": {
           "match_streak": 0,
-          "hour_ok_streak": 5,
+          "hour_ok_streak": 8,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
         "ecmwf_ifs": {
           "match_streak": 0,
-          "hour_ok_streak": 22,
+          "hour_ok_streak": 7,
           "match_streak_is_night": false,
-          "hour_ok_streak_is_night": true
+          "hour_ok_streak_is_night": false
         },
         "gfs_seamless": {
           "match_streak": 0,
-          "hour_ok_streak": 4,
+          "hour_ok_streak": 14,
           "match_streak_is_night": false,
-          "hour_ok_streak_is_night": true
+          "hour_ok_streak_is_night": false
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 9,
+          "hour_ok_streak": 7,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         }
@@ -817,8 +995,8 @@
         }
       ],
       "dispersio": {
-        "temp": 2.1,
-        "hr": 10.5,
+        "temp": 2.2,
+        "hr": 10.0,
         "vent": null,
         "alta": false,
         "variables": []
@@ -832,7 +1010,7 @@
       "streaksByModel": {
         "icon_eu": {
           "match_streak": 0,
-          "hour_ok_streak": 27,
+          "hour_ok_streak": 18,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
@@ -844,13 +1022,13 @@
         },
         "gfs_seamless": {
           "match_streak": 0,
-          "hour_ok_streak": 37,
+          "hour_ok_streak": 15,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 13,
+          "hour_ok_streak": 5,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         }
@@ -903,9 +1081,9 @@
         }
       ],
       "dispersio": {
-        "temp": 0.7,
-        "hr": 2.8,
-        "vent": 1.0,
+        "temp": 2.1,
+        "hr": 5.5,
+        "vent": 1.2,
         "alta": false,
         "variables": []
       },
@@ -917,28 +1095,28 @@
       "isNight": false,
       "streaksByModel": {
         "icon_eu": {
-          "match_streak": 10,
-          "hour_ok_streak": 35,
-          "match_streak_is_night": false,
-          "hour_ok_streak_is_night": false
-        },
-        "ecmwf_ifs": {
-          "match_streak": 21,
-          "hour_ok_streak": 63,
+          "match_streak": 44,
+          "hour_ok_streak": 65,
           "match_streak_is_night": true,
           "hour_ok_streak_is_night": true
         },
-        "gfs_seamless": {
-          "match_streak": 0,
-          "hour_ok_streak": 47,
+        "ecmwf_ifs": {
+          "match_streak": 10,
+          "hour_ok_streak": 34,
           "match_streak_is_night": false,
+          "hour_ok_streak_is_night": false
+        },
+        "gfs_seamless": {
+          "match_streak": 24,
+          "hour_ok_streak": 43,
+          "match_streak_is_night": true,
           "hour_ok_streak_is_night": true
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 24,
+          "hour_ok_streak": 13,
           "match_streak_is_night": false,
-          "hour_ok_streak_is_night": true
+          "hour_ok_streak_is_night": false
         }
       },
       "estacions": [
@@ -976,9 +1154,9 @@
         }
       ],
       "dispersio": {
-        "temp": 0.8,
-        "hr": 4.2,
-        "vent": 0.7,
+        "temp": 1.5,
+        "hr": 5.5,
+        "vent": 0.8,
         "alta": false,
         "variables": []
       },
@@ -986,14 +1164,14 @@
       "sense_dades": []
     },
     "RET_2019_01_Plans de Sant Joan": {
-      "status": "yellow",
+      "status": "red",
       "isNight": false,
       "streaksByModel": {
         "icon_eu": {
           "match_streak": 0,
-          "hour_ok_streak": 6,
+          "hour_ok_streak": 4,
           "match_streak_is_night": false,
-          "hour_ok_streak_is_night": true
+          "hour_ok_streak_is_night": false
         },
         "ecmwf_ifs": {
           "match_streak": 0,
@@ -1003,13 +1181,13 @@
         },
         "gfs_seamless": {
           "match_streak": 0,
-          "hour_ok_streak": 5,
+          "hour_ok_streak": 1,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 3,
+          "hour_ok_streak": 2,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         }
@@ -1042,25 +1220,25 @@
       "streaksByModel": {
         "icon_eu": {
           "match_streak": 0,
-          "hour_ok_streak": 17,
+          "hour_ok_streak": 19,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
         "ecmwf_ifs": {
           "match_streak": 0,
-          "hour_ok_streak": 10,
+          "hour_ok_streak": 11,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
         "gfs_seamless": {
           "match_streak": 0,
-          "hour_ok_streak": 11,
+          "hour_ok_streak": 15,
           "match_streak_is_night": false,
-          "hour_ok_streak_is_night": false
+          "hour_ok_streak_is_night": true
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 6,
+          "hour_ok_streak": 9,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         }
@@ -1100,9 +1278,9 @@
         }
       ],
       "dispersio": {
-        "temp": 0.6,
-        "hr": 3.2,
-        "vent": 4.8,
+        "temp": 1.1,
+        "hr": 4.0,
+        "vent": 3.9,
         "alta": true,
         "variables": [
           "vent"
@@ -1117,7 +1295,7 @@
       "streaksByModel": {
         "icon_eu": {
           "match_streak": 0,
-          "hour_ok_streak": 16,
+          "hour_ok_streak": 17,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
@@ -1129,13 +1307,13 @@
         },
         "gfs_seamless": {
           "match_streak": 0,
-          "hour_ok_streak": 22,
+          "hour_ok_streak": 25,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 14,
+          "hour_ok_streak": 7,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         }
@@ -1176,7 +1354,7 @@
       ],
       "dispersio": {
         "temp": 1.0,
-        "hr": 7.5,
+        "hr": 6.5,
         "vent": 0.5,
         "alta": false,
         "variables": []
@@ -1193,27 +1371,27 @@
       "streaksByModel": {
         "icon_eu": {
           "match_streak": 0,
-          "hour_ok_streak": 57,
+          "hour_ok_streak": 53,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
         "ecmwf_ifs": {
           "match_streak": 0,
-          "hour_ok_streak": 10,
+          "hour_ok_streak": 16,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
         "gfs_seamless": {
           "match_streak": 0,
-          "hour_ok_streak": 16,
+          "hour_ok_streak": 24,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 22,
+          "hour_ok_streak": 12,
           "match_streak_is_night": false,
-          "hour_ok_streak_is_night": true
+          "hour_ok_streak_is_night": false
         }
       },
       "estacions": [
@@ -1259,15 +1437,15 @@
         },
         "gfs_seamless": {
           "match_streak": 0,
-          "hour_ok_streak": 27,
+          "hour_ok_streak": 25,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 10,
+          "hour_ok_streak": 12,
           "match_streak_is_night": false,
-          "hour_ok_streak_is_night": false
+          "hour_ok_streak_is_night": true
         }
       },
       "estacions": [
@@ -1301,19 +1479,19 @@
       "streaksByModel": {
         "icon_eu": {
           "match_streak": 0,
-          "hour_ok_streak": 31,
+          "hour_ok_streak": 29,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
         "ecmwf_ifs": {
           "match_streak": 0,
-          "hour_ok_streak": 25,
+          "hour_ok_streak": 26,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
         "gfs_seamless": {
           "match_streak": 0,
-          "hour_ok_streak": 27,
+          "hour_ok_streak": 20,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
@@ -1321,7 +1499,7 @@
           "match_streak": 0,
           "hour_ok_streak": 5,
           "match_streak_is_night": false,
-          "hour_ok_streak_is_night": false
+          "hour_ok_streak_is_night": true
         }
       },
       "estacions": [
@@ -1355,27 +1533,27 @@
       "streaksByModel": {
         "icon_eu": {
           "match_streak": 0,
-          "hour_ok_streak": 18,
+          "hour_ok_streak": 16,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
         "ecmwf_ifs": {
           "match_streak": 0,
-          "hour_ok_streak": 12,
+          "hour_ok_streak": 18,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
         "gfs_seamless": {
           "match_streak": 0,
-          "hour_ok_streak": 12,
+          "hour_ok_streak": 15,
           "match_streak_is_night": false,
-          "hour_ok_streak_is_night": false
+          "hour_ok_streak_is_night": true
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 22,
+          "hour_ok_streak": 12,
           "match_streak_is_night": false,
-          "hour_ok_streak_is_night": true
+          "hour_ok_streak_is_night": false
         }
       },
       "estacions": [
@@ -1428,7 +1606,7 @@
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 4,
+          "hour_ok_streak": 5,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         }
@@ -1468,8 +1646,8 @@
         }
       ],
       "dispersio": {
-        "temp": 3.2,
-        "hr": 7.2,
+        "temp": 3.0,
+        "hr": 6.8,
         "vent": 0.5,
         "alta": false,
         "variables": []
@@ -1483,27 +1661,27 @@
       "streaksByModel": {
         "icon_eu": {
           "match_streak": 0,
-          "hour_ok_streak": 28,
+          "hour_ok_streak": 32,
           "match_streak_is_night": false,
-          "hour_ok_streak_is_night": true
+          "hour_ok_streak_is_night": false
         },
         "ecmwf_ifs": {
           "match_streak": 0,
-          "hour_ok_streak": 22,
+          "hour_ok_streak": 21,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
         "gfs_seamless": {
           "match_streak": 0,
-          "hour_ok_streak": 54,
+          "hour_ok_streak": 30,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 14,
+          "hour_ok_streak": 12,
           "match_streak_is_night": false,
-          "hour_ok_streak_is_night": true
+          "hour_ok_streak_is_night": false
         }
       },
       "estacions": [
@@ -1530,32 +1708,32 @@
       ]
     },
     "REMS_2021_01_Odena-Mas Rumbà": {
-      "status": "green",
+      "status": "yellow",
       "isNight": false,
       "streaksByModel": {
         "icon_eu": {
-          "match_streak": 0,
-          "hour_ok_streak": 22,
+          "match_streak": 7,
+          "hour_ok_streak": 38,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
         "ecmwf_ifs": {
-          "match_streak": 8,
-          "hour_ok_streak": 15,
+          "match_streak": 2,
+          "hour_ok_streak": 13,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
         "gfs_seamless": {
-          "match_streak": 13,
-          "hour_ok_streak": 27,
-          "match_streak_is_night": false,
+          "match_streak": 33,
+          "hour_ok_streak": 33,
+          "match_streak_is_night": true,
           "hour_ok_streak_is_night": true
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 14,
+          "hour_ok_streak": 20,
           "match_streak_is_night": false,
-          "hour_ok_streak_is_night": false
+          "hour_ok_streak_is_night": true
         }
       },
       "estacions": [
@@ -1593,9 +1771,9 @@
         }
       ],
       "dispersio": {
-        "temp": 2.3,
-        "hr": 4.2,
-        "vent": 0.7,
+        "temp": 2.2,
+        "hr": 5.2,
+        "vent": 0.6,
         "alta": false,
         "variables": []
       },
@@ -1610,26 +1788,26 @@
       "isNight": false,
       "streaksByModel": {
         "icon_eu": {
-          "match_streak": 0,
-          "hour_ok_streak": 21,
+          "match_streak": 6,
+          "hour_ok_streak": 19,
           "match_streak_is_night": false,
-          "hour_ok_streak_is_night": true
+          "hour_ok_streak_is_night": false
         },
         "ecmwf_ifs": {
           "match_streak": 0,
-          "hour_ok_streak": 20,
+          "hour_ok_streak": 19,
           "match_streak_is_night": false,
-          "hour_ok_streak_is_night": true
+          "hour_ok_streak_is_night": false
         },
         "gfs_seamless": {
           "match_streak": 0,
-          "hour_ok_streak": 15,
+          "hour_ok_streak": 12,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 14,
+          "hour_ok_streak": 13,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         }
@@ -1720,9 +1898,9 @@
         }
       ],
       "dispersio": {
-        "temp": 3.0,
-        "hr": 10.8,
-        "vent": 2.4,
+        "temp": 3.9,
+        "hr": 11.8,
+        "vent": 2.8,
         "alta": false,
         "variables": []
       },
@@ -1735,7 +1913,7 @@
       "streaksByModel": {
         "icon_eu": {
           "match_streak": 0,
-          "hour_ok_streak": 37,
+          "hour_ok_streak": 30,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
@@ -1747,15 +1925,15 @@
         },
         "gfs_seamless": {
           "match_streak": 0,
-          "hour_ok_streak": 37,
+          "hour_ok_streak": 32,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 17,
+          "hour_ok_streak": 10,
           "match_streak_is_night": false,
-          "hour_ok_streak_is_night": true
+          "hour_ok_streak_is_night": false
         }
       },
       "estacions": [
@@ -1793,9 +1971,9 @@
         }
       ],
       "dispersio": {
-        "temp": 2.3,
-        "hr": 4.2,
-        "vent": 0.7,
+        "temp": 2.2,
+        "hr": 5.2,
+        "vent": 0.6,
         "alta": false,
         "variables": []
       },
