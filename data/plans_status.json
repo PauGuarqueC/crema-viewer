@@ -1,13 +1,13 @@
 {
-  "generat": "2026-12-26T13:00:26Z",
+  "generat": "2026-12-26T16:00:29Z",
   "plans": {
     "REC_2019_10_La Traveria - Obertes - Garriga": {
       "status": "green",
       "isNight": false,
       "streaksByModel": {
         "icon_eu": {
-          "match_streak": 4,
-          "hour_ok_streak": 7,
+          "match_streak": 3,
+          "hour_ok_streak": 10,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
@@ -25,7 +25,7 @@
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 4,
+          "hour_ok_streak": 5,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         }
@@ -62,8 +62,8 @@
         }
       ],
       "dispersio": {
-        "temp": 6.0,
-        "hr": 45.2,
+        "temp": 7.6,
+        "hr": 59.5,
         "vent": null,
         "alta": true,
         "variables": [
@@ -82,8 +82,8 @@
       "isNight": false,
       "streaksByModel": {
         "icon_eu": {
-          "match_streak": 2,
-          "hour_ok_streak": 18,
+          "match_streak": 1,
+          "hour_ok_streak": 26,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
@@ -141,8 +141,8 @@
         }
       ],
       "dispersio": {
-        "temp": 2.0,
-        "hr": 5.2,
+        "temp": 2.2,
+        "hr": 7.5,
         "vent": 0.2,
         "alta": false,
         "variables": []
@@ -156,7 +156,7 @@
       "streaksByModel": {
         "icon_eu": {
           "match_streak": 0,
-          "hour_ok_streak": 18,
+          "hour_ok_streak": 21,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
@@ -212,7 +212,7 @@
       ],
       "dispersio": {
         "temp": 6.6,
-        "hr": 4.0,
+        "hr": 3.5,
         "vent": null,
         "alta": true,
         "variables": [
@@ -231,7 +231,7 @@
       "streaksByModel": {
         "icon_eu": {
           "match_streak": 0,
-          "hour_ok_streak": 18,
+          "hour_ok_streak": 21,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
@@ -282,7 +282,7 @@
       "streaksByModel": {
         "icon_eu": {
           "match_streak": 0,
-          "hour_ok_streak": 18,
+          "hour_ok_streak": 21,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
@@ -335,7 +335,7 @@
       "isNight": false,
       "streaksByModel": {
         "icon_eu": {
-          "match_streak": 2,
+          "match_streak": 1,
           "hour_ok_streak": 7,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
@@ -391,8 +391,8 @@
         }
       ],
       "dispersio": {
-        "temp": 2.2,
-        "hr": 7.5,
+        "temp": 2.5,
+        "hr": 10.2,
         "vent": null,
         "alta": false,
         "variables": []
@@ -406,7 +406,7 @@
       "streaksByModel": {
         "icon_eu": {
           "match_streak": 0,
-          "hour_ok_streak": 6,
+          "hour_ok_streak": 5,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
@@ -474,8 +474,8 @@
         }
       ],
       "dispersio": {
-        "temp": 4.7,
-        "hr": 24.8,
+        "temp": 5.3,
+        "hr": 32.2,
         "vent": null,
         "alta": true,
         "variables": [
@@ -495,7 +495,7 @@
       "streaksByModel": {
         "icon_eu": {
           "match_streak": 0,
-          "hour_ok_streak": 6,
+          "hour_ok_streak": 5,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
@@ -550,8 +550,8 @@
         }
       ],
       "dispersio": {
-        "temp": 4.0,
-        "hr": 24.8,
+        "temp": 4.5,
+        "hr": 32.2,
         "vent": null,
         "alta": true,
         "variables": [
@@ -570,8 +570,8 @@
       "isNight": false,
       "streaksByModel": {
         "icon_eu": {
-          "match_streak": 4,
-          "hour_ok_streak": 6,
+          "match_streak": 3,
+          "hour_ok_streak": 7,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
@@ -589,7 +589,7 @@
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 5,
+          "hour_ok_streak": 6,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         }
@@ -641,9 +641,9 @@
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 4,
+          "hour_ok_streak": 3,
           "match_streak_is_night": false,
-          "hour_ok_streak_is_night": false
+          "hour_ok_streak_is_night": true
         }
       },
       "estacions": [
@@ -676,7 +676,7 @@
       "isNight": false,
       "streaksByModel": {
         "icon_eu": {
-          "match_streak": 2,
+          "match_streak": 1,
           "hour_ok_streak": 7,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
@@ -732,8 +732,8 @@
         }
       ],
       "dispersio": {
-        "temp": 6.0,
-        "hr": 45.2,
+        "temp": 7.6,
+        "hr": 59.5,
         "vent": null,
         "alta": true,
         "variables": [
@@ -752,7 +752,7 @@
       "isNight": false,
       "streaksByModel": {
         "icon_eu": {
-          "match_streak": 0,
+          "match_streak": 1,
           "hour_ok_streak": 5,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
@@ -804,7 +804,7 @@
       "isNight": false,
       "streaksByModel": {
         "icon_eu": {
-          "match_streak": 4,
+          "match_streak": 2,
           "hour_ok_streak": 7,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
@@ -860,8 +860,8 @@
         }
       ],
       "dispersio": {
-        "temp": 2.2,
-        "hr": 7.5,
+        "temp": 2.5,
+        "hr": 10.2,
         "vent": null,
         "alta": false,
         "variables": []
@@ -948,7 +948,7 @@
       "streaksByModel": {
         "icon_eu": {
           "match_streak": 0,
-          "hour_ok_streak": 10,
+          "hour_ok_streak": 11,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
@@ -966,7 +966,7 @@
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 6,
+          "hour_ok_streak": 7,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         }
@@ -1003,8 +1003,8 @@
         }
       ],
       "dispersio": {
-        "temp": 2.5,
-        "hr": 5.2,
+        "temp": 2.6,
+        "hr": 4.0,
         "vent": null,
         "alta": false,
         "variables": []
@@ -1013,14 +1013,14 @@
       "sense_dades": []
     },
     "REG_2023_03_Montgrí III": {
-      "status": "yellow",
+      "status": "green",
       "isNight": false,
       "streaksByModel": {
         "icon_eu": {
-          "match_streak": 2,
-          "hour_ok_streak": 7,
+          "match_streak": 6,
+          "hour_ok_streak": 6,
           "match_streak_is_night": false,
-          "hour_ok_streak_is_night": false
+          "hour_ok_streak_is_night": true
         },
         "ecmwf_ifs": {
           "match_streak": 8,
@@ -1036,7 +1036,7 @@
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 2,
+          "hour_ok_streak": 4,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         }
@@ -1090,8 +1090,8 @@
       ],
       "dispersio": {
         "temp": 4.0,
-        "hr": 22.0,
-        "vent": 1.4,
+        "hr": 20.0,
+        "vent": 1.6,
         "alta": true,
         "variables": [
           "temp",
@@ -1106,7 +1106,7 @@
       "isNight": false,
       "streaksByModel": {
         "icon_eu": {
-          "match_streak": 8,
+          "match_streak": 10,
           "hour_ok_streak": 19,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
@@ -1165,9 +1165,9 @@
         }
       ],
       "dispersio": {
-        "temp": 3.2,
-        "hr": 16.2,
-        "vent": 0.7,
+        "temp": 3.5,
+        "hr": 17.8,
+        "vent": 0.8,
         "alta": false,
         "variables": []
       },
@@ -1180,7 +1180,7 @@
       "streaksByModel": {
         "icon_eu": {
           "match_streak": 0,
-          "hour_ok_streak": 7,
+          "hour_ok_streak": 6,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         },
@@ -1198,7 +1198,7 @@
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 3,
+          "hour_ok_streak": 1,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         }
@@ -1231,7 +1231,7 @@
       "streaksByModel": {
         "icon_eu": {
           "match_streak": 0,
-          "hour_ok_streak": 11,
+          "hour_ok_streak": 12,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
@@ -1249,9 +1249,9 @@
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 7,
+          "hour_ok_streak": 9,
           "match_streak_is_night": false,
-          "hour_ok_streak_is_night": false
+          "hour_ok_streak_is_night": true
         }
       },
       "estacions": [
@@ -1289,9 +1289,9 @@
         }
       ],
       "dispersio": {
-        "temp": 2.9,
-        "hr": 12.5,
-        "vent": 5.0,
+        "temp": 3.8,
+        "hr": 18.5,
+        "vent": 6.1,
         "alta": true,
         "variables": [
           "vent"
@@ -1326,7 +1326,7 @@
           "match_streak": 0,
           "hour_ok_streak": 4,
           "match_streak_is_night": false,
-          "hour_ok_streak_is_night": true
+          "hour_ok_streak_is_night": false
         }
       },
       "estacions": [
@@ -1364,7 +1364,7 @@
         }
       ],
       "dispersio": {
-        "temp": 0.9,
+        "temp": 1.1,
         "hr": 5.5,
         "vent": 0.2,
         "alta": false,
@@ -1381,7 +1381,7 @@
       "isNight": false,
       "streaksByModel": {
         "icon_eu": {
-          "match_streak": 2,
+          "match_streak": 4,
           "hour_ok_streak": 15,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
@@ -1490,7 +1490,7 @@
       "streaksByModel": {
         "icon_eu": {
           "match_streak": 0,
-          "hour_ok_streak": 17,
+          "hour_ok_streak": 20,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         },
@@ -1544,7 +1544,7 @@
       "streaksByModel": {
         "icon_eu": {
           "match_streak": 9,
-          "hour_ok_streak": 20,
+          "hour_ok_streak": 18,
           "match_streak_is_night": true,
           "hour_ok_streak_is_night": true
         },
@@ -1562,7 +1562,7 @@
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 9,
+          "hour_ok_streak": 7,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         }
@@ -1657,9 +1657,9 @@
         }
       ],
       "dispersio": {
-        "temp": 3.0,
+        "temp": 3.6,
         "hr": 7.0,
-        "vent": 1.2,
+        "vent": 1.7,
         "alta": false,
         "variables": []
       },
@@ -1782,9 +1782,9 @@
         }
       ],
       "dispersio": {
-        "temp": 2.4,
-        "hr": 8.5,
-        "vent": 0.9,
+        "temp": 2.1,
+        "hr": 12.2,
+        "vent": 0.6,
         "alta": false,
         "variables": []
       },
@@ -1799,7 +1799,7 @@
       "isNight": false,
       "streaksByModel": {
         "icon_eu": {
-          "match_streak": 2,
+          "match_streak": 3,
           "hour_ok_streak": 16,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
@@ -1909,9 +1909,9 @@
         }
       ],
       "dispersio": {
-        "temp": 2.7,
-        "hr": 7.2,
-        "vent": 6.1,
+        "temp": 2.8,
+        "hr": 15.0,
+        "vent": 5.7,
         "alta": true,
         "variables": [
           "vent"
@@ -1925,10 +1925,10 @@
       "isNight": false,
       "streaksByModel": {
         "icon_eu": {
-          "match_streak": 0,
-          "hour_ok_streak": 10,
+          "match_streak": 2,
+          "hour_ok_streak": 19,
           "match_streak_is_night": false,
-          "hour_ok_streak_is_night": false
+          "hour_ok_streak_is_night": true
         },
         "ecmwf_ifs": {
           "match_streak": 0,
@@ -1984,9 +1984,9 @@
         }
       ],
       "dispersio": {
-        "temp": 2.4,
-        "hr": 8.5,
-        "vent": 0.9,
+        "temp": 2.1,
+        "hr": 12.2,
+        "vent": 0.6,
         "alta": false,
         "variables": []
       },
