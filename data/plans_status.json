@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-27T19:00:28Z",
+  "generat": "2026-12-27T22:00:24Z",
   "plans": {
     "REC_2019_10_La Traveria - Obertes - Garriga": {
       "status": "red",
@@ -24,8 +24,8 @@
           "hour_ok_streak_is_night": true
         },
         "arome_france": {
-          "match_streak": 3,
-          "hour_ok_streak": 3,
+          "match_streak": 2,
+          "hour_ok_streak": 2,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         }
@@ -77,6 +77,79 @@
       },
       "sense_dades": []
     },
+    "REC_2022_01_El Muntaner": {
+      "status": "green",
+      "isNight": false,
+      "streaksByModel": {
+        "icon_eu": {
+          "match_streak": 5,
+          "hour_ok_streak": 5,
+          "match_streak_is_night": false,
+          "hour_ok_streak_is_night": false
+        },
+        "ecmwf_ifs": {
+          "match_streak": 20,
+          "hour_ok_streak": 20,
+          "match_streak_is_night": true,
+          "hour_ok_streak_is_night": true
+        },
+        "gfs_seamless": {
+          "match_streak": 18,
+          "hour_ok_streak": 18,
+          "match_streak_is_night": true,
+          "hour_ok_streak_is_night": true
+        },
+        "arome_france": {
+          "match_streak": 4,
+          "hour_ok_streak": 4,
+          "match_streak_is_night": true,
+          "hour_ok_streak_is_night": true
+        }
+      },
+      "estacions": [
+        {
+          "code": "V5",
+          "nom": "Perafita",
+          "dist_km": 4.2,
+          "alt": 777,
+          "dalt_m": -55,
+          "d_ef_km": 4.5,
+          "variables": [
+            "temp",
+            "hr",
+            "vent",
+            "ventdir",
+            "rad",
+            "precip"
+          ]
+        },
+        {
+          "code": "CC",
+          "nom": "Orís",
+          "dist_km": 6.8,
+          "alt": 627,
+          "dalt_m": -205,
+          "d_ef_km": 9.1,
+          "variables": [
+            "temp",
+            "hr",
+            "vent",
+            "ventdir",
+            "rad",
+            "precip"
+          ]
+        }
+      ],
+      "dispersio": {
+        "temp": 2.5,
+        "hr": 12.0,
+        "vent": 0.2,
+        "alta": false,
+        "variables": []
+      },
+      "representativitat": null,
+      "sense_dades": []
+    },
     "REC_2023_02_Pi negre Coll de Port": {
       "status": "yellow",
       "isNight": false,
@@ -101,7 +174,7 @@
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 13,
+          "hour_ok_streak": 16,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         }
@@ -893,7 +966,7 @@
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 5,
+          "hour_ok_streak": 6,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         }
@@ -940,7 +1013,7 @@
       "sense_dades": []
     },
     "REG_2023_03_Montgrí III": {
-      "status": "yellow",
+      "status": "green",
       "isNight": false,
       "streaksByModel": {
         "icon_eu": {
@@ -962,8 +1035,8 @@
           "hour_ok_streak_is_night": true
         },
         "arome_france": {
-          "match_streak": 9,
-          "hour_ok_streak": 9,
+          "match_streak": 10,
+          "hour_ok_streak": 10,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         }
@@ -1048,8 +1121,8 @@
           "hour_ok_streak_is_night": true
         },
         "arome_france": {
-          "match_streak": 21,
-          "hour_ok_streak": 21,
+          "match_streak": 22,
+          "hour_ok_streak": 22,
           "match_streak_is_night": true,
           "hour_ok_streak_is_night": true
         }
@@ -1378,7 +1451,7 @@
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 13,
+          "hour_ok_streak": 15,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         }
@@ -1432,7 +1505,7 @@
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 35,
+          "hour_ok_streak": 37,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         }
@@ -1741,8 +1814,8 @@
           "hour_ok_streak_is_night": false
         },
         "arome_france": {
-          "match_streak": 2,
-          "hour_ok_streak": 2,
+          "match_streak": 5,
+          "hour_ok_streak": 5,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         }
