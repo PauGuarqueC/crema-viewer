@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-27T07:00:25Z",
+  "generat": "2026-12-27T10:00:27Z",
   "plans": {
     "REC_2019_10_La Traveria - Obertes - Garriga": {
       "status": "red",
@@ -36,8 +36,8 @@
           "nom": "Muntanyola",
           "dist_km": 11.1,
           "alt": 816,
-          "dalt_m": null,
-          "d_ef_km": 11.1,
+          "dalt_m": 300,
+          "d_ef_km": 14.3,
           "variables": [
             "temp",
             "hr",
@@ -52,8 +52,8 @@
           "nom": "Artés",
           "dist_km": 14.8,
           "alt": 287,
-          "dalt_m": null,
-          "d_ef_km": 14.8,
+          "dalt_m": -229,
+          "d_ef_km": 16.3,
           "variables": [
             "temp",
             "hr",
