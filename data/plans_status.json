@@ -1,79 +1,6 @@
 {
-  "generat": "2026-12-30T07:00:29Z",
+  "generat": "2026-12-30T10:00:27Z",
   "plans": {
-    "REC_2019_10_La Traveria - Obertes - Garriga": {
-      "status": "red",
-      "isNight": false,
-      "streaksByModel": {
-        "icon_eu": {
-          "match_streak": 0,
-          "hour_ok_streak": 6,
-          "match_streak_is_night": false,
-          "hour_ok_streak_is_night": true
-        },
-        "ecmwf_ifs": {
-          "match_streak": 3,
-          "hour_ok_streak": 10,
-          "match_streak_is_night": false,
-          "hour_ok_streak_is_night": false
-        },
-        "gfs_seamless": {
-          "match_streak": 6,
-          "hour_ok_streak": 6,
-          "match_streak_is_night": false,
-          "hour_ok_streak_is_night": false
-        },
-        "arome_france": {
-          "match_streak": 0,
-          "hour_ok_streak": 0,
-          "match_streak_is_night": false,
-          "hour_ok_streak_is_night": false
-        }
-      },
-      "estacions": [
-        {
-          "code": "CY",
-          "nom": "Muntanyola",
-          "dist_km": 11.1,
-          "alt": 816,
-          "dalt_m": 300,
-          "d_ef_km": 14.3,
-          "variables": [
-            "temp",
-            "hr",
-            "vent",
-            "ventdir",
-            "rad",
-            "precip"
-          ]
-        },
-        {
-          "code": "WW",
-          "nom": "Artés",
-          "dist_km": 14.8,
-          "alt": 287,
-          "dalt_m": -229,
-          "d_ef_km": 16.3,
-          "variables": [
-            "temp",
-            "hr",
-            "precip"
-          ]
-        }
-      ],
-      "dispersio": {
-        "temp": 2.0,
-        "hr": 5.5,
-        "vent": null,
-        "alta": false,
-        "variables": []
-      },
-      "representativitat": {
-        "nivell": "moderada",
-        "motiu": "distancia"
-      },
-      "sense_dades": []
-    },
     "REC_2022_01_El Muntaner": {
       "status": "red",
       "isNight": false,
@@ -109,8 +36,8 @@
           "nom": "Perafita",
           "dist_km": 4.2,
           "alt": 777,
-          "dalt_m": -55,
-          "d_ef_km": 4.5,
+          "dalt_m": null,
+          "d_ef_km": 4.2,
           "variables": [
             "temp",
             "hr",
@@ -125,8 +52,8 @@
           "nom": "Orís",
           "dist_km": 6.8,
           "alt": 627,
-          "dalt_m": -205,
-          "d_ef_km": 9.1,
+          "dalt_m": null,
+          "d_ef_km": 6.8,
           "variables": [
             "temp",
             "hr",
