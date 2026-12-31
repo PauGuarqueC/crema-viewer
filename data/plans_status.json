@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-31T19:00:14Z",
+  "generat": "2026-12-31T22:00:14Z",
   "plans": {
     "REC_2019_10_La Traveria - Obertes - Garriga": {
       "status": "yellow",
@@ -24,8 +24,8 @@
           "hour_ok_streak_is_night": true
         },
         "arome_france": {
-          "match_streak": 3,
-          "hour_ok_streak": 3,
+          "match_streak": 4,
+          "hour_ok_streak": 4,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         }
@@ -581,8 +581,8 @@
           "hour_ok_streak_is_night": true
         },
         "arome_france": {
-          "match_streak": 2,
-          "hour_ok_streak": 2,
+          "match_streak": 3,
+          "hour_ok_streak": 3,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         }
@@ -687,8 +687,8 @@
           "hour_ok_streak_is_night": true
         },
         "arome_france": {
-          "match_streak": 2,
-          "hour_ok_streak": 2,
+          "match_streak": 3,
+          "hour_ok_streak": 3,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": false
         }
@@ -956,7 +956,7 @@
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 8,
+          "hour_ok_streak": 13,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         }
@@ -1028,7 +1028,7 @@
           "match_streak": 0,
           "hour_ok_streak": 31,
           "match_streak_is_night": false,
-          "hour_ok_streak_is_night": true
+          "hour_ok_streak_is_night": false
         }
       },
       "estacions": [
@@ -1493,9 +1493,9 @@
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 2,
+          "hour_ok_streak": 3,
           "match_streak_is_night": false,
-          "hour_ok_streak_is_night": false
+          "hour_ok_streak_is_night": true
         }
       },
       "estacions": [
@@ -1803,7 +1803,7 @@
         },
         "arome_france": {
           "match_streak": 3,
-          "hour_ok_streak": 8,
+          "hour_ok_streak": 9,
           "match_streak_is_night": true,
           "hour_ok_streak_is_night": true
         }
@@ -1927,7 +1927,7 @@
         },
         "arome_france": {
           "match_streak": 0,
-          "hour_ok_streak": 10,
+          "hour_ok_streak": 8,
           "match_streak_is_night": false,
           "hour_ok_streak_is_night": true
         }
